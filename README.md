@@ -16,7 +16,7 @@ A full-stack PHP/MySQL web application that includes user authentication (regist
 - PHP
 - MySQL
 - HTML / CSS / JavaScript
-- Bootstrap
+- Bootstrap 
 - jQuery
 - XAMPP (recommended for local development)
 
