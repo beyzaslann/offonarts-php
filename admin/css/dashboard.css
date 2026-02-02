@@ -1,0 +1,274 @@
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+body.dark-mode .sidebar {
+    background: #1e1e1e;
+}
+
+body.dark-mode .main-content h1 {
+    color: #fff;
+}
+
+body.dark-mode .stat-card {
+    background: #242424;
+    color: #fff;
+}
+
+body.dark-mode .stat-card p {
+    color: #ffb347;
+}
+
+body.dark-mode .sidebar-menu a {
+    color: #ddd;
+}
+
+body.dark-mode .sidebar-menu a:hover {
+    background-color: #ff7d27;
+    color: #fff;
+}
+
+.sidebar {
+    width: 250px;
+    background: #fff;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.sidebar-header h2 {
+    font-size: 22px;
+    color: #ff7d27;
+    margin-bottom: 30px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li {
+    margin-bottom: 20px;
+}
+
+.sidebar-menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    padding: 8px 12px;
+    display: block;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+.sidebar-menu a:hover {
+    background-color: #ff7d27;
+    color: #fff;
+}
+
+.sidebar-menu .logout {
+    background-color: red;
+    color: white;
+}
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+.main-content h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.dark-toggle {
+    margin-top: auto;
+    padding-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+body.dark-mode .mesajlar-slider {
+    background-color: #1e1e1e;
+    color: #eee;
+    box-shadow: 0 2px 6px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .mesajlar-slider h3 {
+    color: #ffa94d;
+}
+
+body.dark-mode .message-list li {
+    border-bottom: 1px solid #333;
+    color: #ddd;
+}
+
+body.dark-mode .message-list li strong {
+    color: #ffb347;
+}
+
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 45px;
+    height: 24px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    background-color: #ccc;
+    border-radius: 24px;
+    top: 0; left: 0;
+    right: 0; bottom: 0;
+    transition: 0.4s;
+}
+
+.slider::before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    border-radius: 50%;
+    transition: 0.4s;
+}
+
+input:checked + .slider {
+    background-color: #ff7d27;
+}
+input:checked + .slider::before {
+    transform: translateX(21px);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.stat-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+
+.stat-card h3 {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.stat-card p {
+    font-size: 36px;
+    font-weight: bold;
+    color: #ff7d27;
+    margin: 0;
+}
+
+.mesajlar-slider {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 30px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+    max-height: 200px;
+    overflow: hidden;
+    position: relative;
+}
+
+.mesajlar-slider h3 {
+    margin-top: 0;
+    color: #ff7d27;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.slider-container {
+    position: relative;
+    height: 150px;
+    overflow: hidden;
+}
+
+.mesajlar-slider {
+    margin-top: 30px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    overflow: hidden;
+    position: relative;
+}
+
+.mesajlar-slider h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #333;
+}
+
+.slider-container {
+    height: 180px;
+    overflow: hidden;
+    position: relative;
+}
+
+.message-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    animation: slideUp 12s linear infinite;
+}
+
+.message-list li {
+    padding: 10px 14px;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #444;
+}
+
+.message-list li strong {
+    color: #ff7d27;
+    margin-right: 5px;
+}
+
+@keyframes slideUp {
+    0%   { transform: translateY(0); }
+    100% { transform: translateY(-100%); }
+}
+

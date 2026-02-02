@@ -1,0 +1,26 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Dependency folders (if any in future)
+vendor/
+node_modules/
+
+# Runtime uploads (recommended for clean repo)
+uploads/
+
+# Cache/temp (just in case)
+tmp/
+cache/
+
+# Prepros config
+prepros-6.config
+
+# Optional: ignore local DB config if you later move creds to a separate file
+# admin/config.php
+# db_connection.php
